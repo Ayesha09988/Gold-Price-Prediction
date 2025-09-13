@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gold Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Gold Price Prediction 🪙</h1>
+    <form method="POST">
+        <label>SPX:</label>
+        <input type="number" step="any" name="spx" required>
+
+        <label>USO:</label>
+        <input type="number" step="any" name="uso" required>
+
+        <label>SLV:</label>
+        <input type="number" step="any" name="slv" required>
+
+        <label>EUR/USD:</label>
+        <input type="number" step="any" name="eurusd" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if prediction %}
+        <div class="result">
+            <h2>Predicted Gold Price: {{ prediction }}</h2>
+        </div>
+    {% endif %}
+</div>
+</body>
+</html>

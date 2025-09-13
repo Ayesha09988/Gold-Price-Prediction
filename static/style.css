@@ -1,0 +1,85 @@
+body {
+    background: #f5f6fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('https://discoveryalert.com.au/wp-content/uploads/2025/04/7da37aad-b4fc-410e-b328-78424b19c8ec-1024x585.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.55); 
+    max-width: 400px;
+    margin: 60px auto 0 auto;
+    padding: 32px 28px 24px 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); 
+}
+h1 {
+    text-align: center;
+    color: #d4af37;
+    margin-bottom: 28px;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+label {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+input[type="number"] {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border 0.2s;
+}
+
+input[type="number"]:focus {
+    border: 1.5px solid #d4af37;
+    outline: none;
+}
+
+button[type="submit"] {
+    margin-top: 10px;
+    padding: 10px 0;
+    background: #d4af37;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+    background: #bfa133;
+}
+
+.result {
+    margin-top: 24px;
+    padding: 16px;
+    background: #f9f6ee;
+    border-left: 4px solid #d4af37;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.result h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.3rem;
+}
